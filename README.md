@@ -35,8 +35,7 @@ recovered in November 2026.
   version is too old.
 
   ```r
-  # the package lives on this branch until it is merged to master
-  remotes::install_github("victoraLab/MIBS@package-conversion")
+  remotes::install_github("victoraLab/MIBS")
   ```
 
 - CRAN: `shiny`, `shinythemes`, `bslib`, `plotly`, `DT`, `ggplot2`,

@@ -8,6 +8,6 @@ if (!requireNamespace("MIBS", quietly = TRUE) ||
     utils::packageVersion("MIBS") < min_mibs) {
   stop("MIBS-App needs the MIBS package, version >= ", min_mibs, ".\n",
        "Install or update it with:\n",
-       "  remotes::install_github(\"victoraLab/MIBS@package-conversion\")",
+       "  remotes::install_github(\"victoraLab/MIBS\")",
        call. = FALSE)
 }
