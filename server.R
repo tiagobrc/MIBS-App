@@ -239,6 +239,9 @@ df.bar  <- eventReactive(input$predict, {
         dt <- as.data.frame(mat())
         my_data <- gather(dt, "Groups")
         
+        validate(need(length(unique(my_data$Groups)) >= 2,
+                      "Dunn's test needs at least two groups. Choose a Plot group other than All."))
+
         str3 <- dunnTest(value ~ Groups, data=my_data, method="bh")
         
         return(as.data.frame(str3$res))
