@@ -87,11 +87,11 @@ fluidPage(
                        
                        actionButton("align.seq", "Align Sequences"),
                        
-                       numericInput("lookahead", "aa number ahead of pattern", value = 0, min = 0, max = 40),
+                       numericInput("lookahead", "aa number ahead of pattern", value = 8, min = 0, max = 40),
                        
                        textInput("pattern2", 
-                                 label = "Choose a pattern",
-                                 value = "GTGTGT",
+                                 label = "Choose an amino-acid pattern",
+                                 value = "WGQG",
                                  width = NULL,
                                  placeholder = NULL),
                        
