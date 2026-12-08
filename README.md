@@ -34,13 +34,11 @@ the pairwise Dunn comparisons (Benjamini-Hochberg adjusted):
 ### Alignment tab
 
 100 random sequences aligned with Clustal Omega, then "Predict clonality" with
-the pattern `WGQG` and 8 amino acids of lookahead. 77 of the 100 sequences
-contain the pattern; the 23 that do not fall into 23 clones. The bar plot
-compares the number of distinct junction amino-acid sequences ("Truth") with
-the number of distinct windows the pattern recovers ("Sequenced"). The sample
-is random, so the numbers change from run to run, and the default pattern
-`GTGTGT` matches nothing in the amino-acid alignment, so change it before
-predicting.
+the default pattern `WGQG` and 8 amino acids of lookahead. 77 of the 100
+sequences contain the pattern; the 23 that do not fall into 23 clones. The bar
+plot compares the number of distinct junction amino-acid sequences ("Truth")
+with the number of distinct windows the pattern recovers ("Sequenced"). The
+sample is random, so the numbers change from run to run.
 
 ![Alignment tab with sequence logo, clonality prediction and missed clones](img/04-alignment.png)
 
