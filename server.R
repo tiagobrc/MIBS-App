@@ -111,7 +111,7 @@ df.bar  <- eventReactive(input$predict, {
   df <- as.data.frame(extractAt(selectedData$translated, flanks))
   full <- full_join(selectedData$dbseqs.df, df, by = c("SEQUENCE_ID" = "group_name"))
   
-  selectedData$missed <- table(is.na(full[["value"]]))[["TRUE"]]
+  selectedData$missed <- sum(is.na(full[["value"]]))
   selectedData$missed.df <- full %>% filter(is.na(full[["value"]])) %>% group_by(CLONE_ID) %>% count() %>% arrange(desc(n))
   
   
